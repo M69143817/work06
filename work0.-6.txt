@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>วัดในจังหวัดเชียงใหม่</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== สีหลักของเว็บ แก้ตรงนี้ที่เดียว ===== */
+    :root {
+      --red: #21b91c;
+      --gold: #d4a017;
+      --cream: #fff8e7;
+      --text: #7c0d0b;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Sarabun', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ===== ส่วนหัว ===== */
+    header {
+      background: linear-gradient(135deg, var(--red), #b5451b);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom: 8px solid var(--gold);
+    }
+    header h1 { font-size: 2.5rem; }
+
+    /* ===== เมนู ===== */
+    nav {
+      background: #4a1010;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 18px;
+    }
+    nav a:hover { background: var(--gold); color: var(--text); }
+
+    /* ===== การ์ดวัด ===== */
+    main {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: white;
+      border-top: 6px solid var(--gold);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      transition: transform 0.3s, box-shadow 0.3s;
+      scroll-margin-top: 70px;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+    }
+    .card h2 { color: var(--red); font-size: 1.35rem; margin-bottom: 8px; }
+    .tag {
+      display: inline-block;
+      background: #d26d0f;
+      border-radius: 20px;
+      padding: 2px 12px;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: var(--red);
+      color: white;
+      text-align: center;
+      padding: 18px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>วัดในจังหวัดเชียงใหม่</h1>
+    <p>ศรัทธา ประวัติศาสตร์ และศิลปะล้านนา</p>
+  </header>
+
+  <nav>
+    <a href="#doisuthep">ดอยสุเทพ</a>
+    <a href="#phrasingh">พระสิงห์</a>
+    <a href="#chediluang">เจดีย์หลวง</a>
+    <a href="#chiangman">เชียงมั่น</a>
+    <a href="#suandok">สวนดอก</a>
+    <a href="#umong">อุโมงค์</a>
+  </nav>
+
+  <main>
+    <section class="card" id="doisuthep">
+      <h2>วัดพระธาตุดอยสุเทพราชวรวิหาร</h2>
+      <span class="tag">อำเภอเมืองเชียงใหม่</span>
+      <p>วัดคู่บ้านคู่เมืองบนดอยสุเทพ มีพระธาตุเจดีย์สีทอง บันไดนาค และจุดชมวิวเมืองเชียงใหม่</p>
+    </section>
+
+    <section class="card" id="phrasingh">
+      <h2>วัดพระสิงห์วรมหาวิหาร</h2>
+      <span class="tag">ในเขตเมืองเก่า</span>
+      <p>ประดิษฐานพระพุทธสิหิงค์ และมีวิหารลายคำที่งดงามตามแบบศิลปะล้านนา</p>
+    </section>
+
+    <section class="card" id="chediluang">
+      <h2>วัดเจดีย์หลวงวรวิหาร</h2>
+      <span class="tag">ในเขตเมืองเก่า</span>
+      <p>โดดเด่นด้วยพระเจดีย์องค์ใหญ่เก่าแก่ และเป็นที่ตั้งของเสาอินทขิล เสาหลักเมืองเชียงใหม่</p>
+    </section>
+
+    <section class="card" id="chiangman">
+      <h2>วัดเชียงมั่น</h2>
+      <span class="tag">ในเขตเมืองเก่า</span>
+      <p>วัดแห่งแรกของเมืองเชียงใหม่ สร้างในสมัยพญามังราย มีเจดีย์ช้างล้อมและพระแก้วขาว</p>
+    </section>
+
+    <section class="card" id="suandok">
+      <h2>วัดสวนดอก</h2>
+      <span class="tag">ถนนสุเทพ</span>
+      <p>สร้างในสมัยพญากือนา มีกู่บรรจุอัฐิเจ้านายฝ่ายเหนือสีขาวเรียงราย</p>
+    </section>
+
+    <section class="card" id="umong">
+      <h2>วัดอุโมงค์ (สวนพุทธธรรม)</h2>
+      <span class="tag">เชิงดอยสุเทพ</span>
+      <p>วัดป่าบรรยากาศร่มรื่น มีอุโมงค์อิฐโบราณ เหมาะแก่การปฏิบัติธรรมและพักผ่อนจิตใจ</p>
+    </section>
+  </main>
+
+  <footer>
+    
+  </footer>
+  </footer>
+
+</body>
+</html>
